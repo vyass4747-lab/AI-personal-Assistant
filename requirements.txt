@@ -1,0 +1,34 @@
+# LLM Provider
+groq
+
+# Environment Configuration
+python-dotenv
+
+# LLM Framework
+langchain
+langchain-groq
+langgraph
+
+# Backend
+fastapi
+uvicorn[standard]
+
+# Data Validation
+pydantic
+
+# HTTP Client
+httpx
+
+# Testing
+pytest
+
+# Code Quality
+ruff
+
+# tavily for web search tool
+langchain-tavily
+
+# for web reader tool
+beautifulsoup4
+
+requests
