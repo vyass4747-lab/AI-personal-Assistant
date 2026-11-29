@@ -32,3 +32,5 @@ langchain-tavily
 beautifulsoup4
 
 requests
+
+pypdf
