@@ -34,3 +34,8 @@ beautifulsoup4
 requests
 
 pypdf
+faster-whisper
+edge-tts
+sounddevice
+sounfile
+numpy
